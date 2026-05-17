@@ -1,2 +1,0 @@
-# Daimond-Lottery-
-Spin 
